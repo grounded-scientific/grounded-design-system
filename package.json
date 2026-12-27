@@ -1,0 +1,16 @@
+{
+  "name": "@grounded-scientific/design-system",
+  "version": "1.0.0",
+  "description": "Canonical design tokens, Tailwind v4 theme, brand mark, and UI guidelines for Grounded Scientific.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/armacintosh/grounded-design-system.git"
+  },
+  "exports": {
+    "./tokens.css": "./tokens.css",
+    "./tailwind.css": "./tailwind.css",
+    "./brand-mark.svg": "./assets/brand-mark.svg"
+  },
+  "files": ["tokens.css", "tailwind.css", "assets", "DESIGN.md", "README.md"]
+}
