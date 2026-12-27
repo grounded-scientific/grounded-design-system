@@ -14,7 +14,7 @@ Canonical source of truth for Grounded Scientific's visual identity, CSS tokens,
 ### From GitHub (Recommended for CI/CD, Cloud Run, Railway & Vercel)
 
 ```bash
-npm install github:armacintosh/grounded-design-system#v1.0.0
+npm install github:grounded-scientific/grounded-design-system#v1.0.0
 ```
 
 ### Local Sibling Repo
@@ -28,7 +28,7 @@ Or in `package.json`:
 ```json
 {
   "dependencies": {
-    "@grounded-scientific/design-system": "github:armacintosh/grounded-design-system#v1.0.0"
+    "@grounded-scientific/design-system": "github:grounded-scientific/grounded-design-system#v1.0.0"
   }
 }
 ```
